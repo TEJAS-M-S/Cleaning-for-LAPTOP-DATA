@@ -28,7 +28,7 @@ Pricing Patterns – How specs impact cost.
 
 Memory Types – Market share of SSDs, HDDs, hybrids.
 
-###Data Cleaning & Processing Steps
+### Data Cleaning & Processing Steps
 
 Data Import – Loaded CSV file from Kaggle into Power BI.
 
