@@ -1,5 +1,5 @@
 # DATA Cleaning-for-LAPTOP-DATA
- ###Tools Used
+ ### Tools Used
 
 Power BI – Data visualization and dashboard creation
 
@@ -9,7 +9,7 @@ DAX (Power BI) – Custom measures and calculated columns
 
 Data Cleaning Functions – Power Query for transformation and filtering
 
- ###Data Source
+ ### Data Source
 
 Kaggle Dataset: “Laptop Price Dataset” (commonly available on Kaggle)
 
@@ -17,7 +17,7 @@ Contains details like brand, CPU, GPU, RAM, screen size, storage type, and price
 
 Publicly accessible for analytics and learning projects.
 
- ###Project Overview
+ ### Project Overview
 The goal was to analyze the laptop market to identify trends in specifications, pricing, and design preferences. The analysis focused on:
 
 CPU & GPU Combinations – Distribution and pairing trends.
