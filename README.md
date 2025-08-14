@@ -1,21 +1,47 @@
 # DATA Cleaning-for-LAPTOP-DATA
-### Exploring Laptop Trends & Market Insights 💻📊
+🛠 ###Tools Used
 
-I’ve been working on a data analysis project to better understand the laptop market — from specifications to pricing patterns. Using Power BI for visualization, I explored multiple dimensions of the dataset, including:
+Power BI – Data visualization and dashboard creation
 
-### Key Insights Covered
+Excel / CSV – Data import, basic structuring, and initial exploration
 
-Laptop CPU & GPU combinations – Identifying the most common configurations and their market presence.
+DAX (Power BI) – Custom measures and calculated columns
 
-Screen Size Trends – Analyzing the popularity of different display sizes across brands.
+Data Cleaning Functions – Power Query for transformation and filtering
 
-Laptop Pricing Analysis – Observing price ranges and how specs influence cost.
+📂 ###Data Source
 
-Memory Types – Breaking down the usage of SSDs, HDDs, and hybrid storage in today’s laptops.
+Kaggle Dataset: “Laptop Price Dataset” (commonly available on Kaggle)
 
-### Why This Matters
-Understanding these trends helps consumers make informed purchasing decisions and aids businesses in aligning their products with market demand.
+Contains details like brand, CPU, GPU, RAM, screen size, storage type, and price.
 
-💡 This analysis is a blend of data cleaning, visualization, and market interpretation, highlighting how data analytics can turn raw information into actionable insights.
+Publicly accessible for analytics and learning projects.
 
-#DataAnalytics #PowerBI #LaptopMarket #DataVisualization #MarketTrends #TechInsights #DataDriven
+📌 ###Project Overview
+The goal was to analyze the laptop market to identify trends in specifications, pricing, and design preferences. The analysis focused on:
+
+CPU & GPU Combinations – Distribution and pairing trends.
+
+Screen Size Popularity – Most common form factors.
+
+Pricing Patterns – How specs impact cost.
+
+Memory Types – Market share of SSDs, HDDs, hybrids.
+
+🧹###Data Cleaning & Processing Steps
+
+Data Import – Loaded CSV file from Kaggle into Power BI.
+
+Column Standardization – Renamed headers for clarity.
+
+Missing Values – Checked for nulls in price, GPU, and memory columns; removed or imputed as needed.
+
+Data Type Conversion – Changed price, RAM, and storage to numerical; ensured screen size was numeric for analysis.
+
+Text Normalization – Unified brand names and memory type labels (e.g., “SSD” vs. “Solid State Drive”).
+
+Outlier Removal – Filtered unrealistic prices/specs (e.g., extremely high or low prices outside reasonable market range).
+
+Feature Extraction – Split combined columns (e.g., CPU model & speed) into separate fields for better analysis.
+
+Data Modeling – Established relationships between CPU, GPU, memory type, and price for Power BI visuals.
