@@ -2,7 +2,7 @@
 ## Table Of Contents
 -[Tools Used](#Tools-Used)
 -[Project Overview](#project-overview)
--[DataSource](#DataSource)
+-[DataSource](#Data-Source)
 -[Data Cleaning & Processing Steps](#DataCleaning-ProcessingSteps)
 -[Recomendation](#recomendations)
 
@@ -17,7 +17,7 @@ DAX (Power BI) – Custom measures and calculated columns
 
 Data Cleaning Functions – Power Query for transformation and filtering
 
- ### Data Source
+ ### DataSource
 
 Kaggle Dataset: “Laptop Price Dataset” (commonly available on Kaggle)
 
@@ -36,7 +36,7 @@ Pricing Patterns – How specs impact cost.
 
 Memory Types – Market share of SSDs, HDDs, hybrids.
 
-### Data Cleaning & Processing Steps
+### DataCleaning&ProcessingSteps
 
 Data Import – Loaded CSV file from Kaggle into Power BI.
 
