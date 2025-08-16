@@ -56,7 +56,7 @@ Text Normalization – Unified brand names and memory type labels (e.g., “SSD�
 
 Outlier Removal – Filtered unrealistic prices/specs (e.g., extremely high or low prices outside reasonable market range).
 
-Feature Extraction – Split combined columns (e.g., CPU model & speed) into separate fields for better analysis.
+###Feature Extraction – Split combined columns (e.g., CPU model & speed) into separate fields for better analysis.
 🔗
 Data Modeling – Established relationships between CPU, GPU, memory type, and price for Power BI visuals.
 ---
