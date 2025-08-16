@@ -60,10 +60,8 @@ Feature Extraction – Split combined columns (e.g., CPU model & speed) into sep
 
 Data Modeling – Established relationships between CPU, GPU, memory type, and price for Power BI visuals.
 
----
-
 ### Images
-
+---
 <img width="1971" height="1125" alt="image" src="https://github.com/user-attachments/assets/080416d1-4a0c-40a1-8083-56a294a5621d" />
 <img width="1971" height="1125" alt="image" src="https://github.com/user-attachments/assets/a68218fe-9542-41c1-a834-7356be5ba6ce" />
 <img width="1262" height="720" alt="image" src="https://github.com/user-attachments/assets/51dd59a0-09ca-485e-85ad-cbb51536cc34" />
